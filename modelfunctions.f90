@@ -32,7 +32,7 @@ subroutine makegrids(params, ig, cg, cpg)
    real(dp), intent(out) :: cpg(ncp)
 
    ! Local variables
-   real(dp) :: mini, max_c, min_c, delp = 4.0_dp
+   real(dp) :: mini, max_c, min_c, delp = 16.0_dp
    real(dp) :: delta, theta
    integer  :: ii, ic
 
