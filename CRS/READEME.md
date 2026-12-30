@@ -83,12 +83,7 @@ Parameters are read from `Input/estfil.txt` if it exists, otherwise defaults are
 ## Configuration (`crs_mod.f90`)
 
 Key settings in the `sizes` module:
-- `nc = 81`: Cash state grid points
-- `ncp = 201`: Cash policy grid points
-- `ni = 201`: Investment grid points
-- `nz = 21`: Productivity grid points
-- `nFirms = 1000`: Number of simulated firms
-- `nYears = 110`: Simulation length (100 burn-in + 10 sample)
+
 - `printfiles = 0/1`: Enable output file writing
 - `verbose = 0/1`: Enable iteration output
 
