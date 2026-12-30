@@ -33,6 +33,7 @@ fortran/
 │   ├── v.asc                # Value function
 │   ├── k.asc, b.asc, d.asc  # Capital, cash and distribution policies
 │   ├── statespaces.txt      # Grids and transition matrix
+│   ├── dist.txt             # Stationary distribution
 │   └── simdata.txt          # Simulated panel
 └── *.f90                    # Source files (see below)
 ```
