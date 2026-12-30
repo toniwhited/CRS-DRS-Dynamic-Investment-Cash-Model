@@ -12,8 +12,6 @@ Firms use capital in a CRS technology to generate operating income. Each period 
 crs/
 ├── Input/
 │   └── estfil.txt           # Parameter values for evaluation
-├── Datfils/                 # Data moments and their covariance matrices
-├── Output/                  # Estimation output (estimates, moments, standard errors, annealing log)
 ├── Outputcomp/              # Model output
 │   ├── policies.txt         # Full policy function output
 │   ├── c.txt, i.txt, d.txt  # Cash, investment, dividend policies
