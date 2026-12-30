@@ -20,6 +20,7 @@ crs/
 │   ├── statespaces.txt      # Grid specifications
 │   ├── simdata.txt          # Simulated panel data
 │   ├── moments.txt          # Computed moments
+│   ├── dist.txt             # Stationary distribution
 │   └── *.png                # Policy function plots
 └── *.f90                    # Source files (see below)
 ```
